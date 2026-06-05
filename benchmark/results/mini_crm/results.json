@@ -1,0 +1,317 @@
+{
+  "baseline": {
+    "checks": [
+      {
+        "id": "file:AGENTS.md",
+        "message": "Required file is missing.",
+        "passed": false,
+        "path": "baseline/AGENTS.md"
+      },
+      {
+        "id": "file:docs/product-spec.md",
+        "message": "Required file is missing.",
+        "passed": false,
+        "path": "baseline/docs/product-spec.md"
+      },
+      {
+        "id": "file:docs/architecture.md",
+        "message": "Required file is missing.",
+        "passed": false,
+        "path": "baseline/docs/architecture.md"
+      },
+      {
+        "id": "file:docs/eval-rubric.md",
+        "message": "Required file is missing.",
+        "passed": false,
+        "path": "baseline/docs/eval-rubric.md"
+      },
+      {
+        "id": "file:features.json",
+        "message": "Required file is missing.",
+        "passed": false,
+        "path": "baseline/features.json"
+      },
+      {
+        "id": "file:progress.jsonl",
+        "message": "Required file is missing.",
+        "passed": false,
+        "path": "baseline/progress.jsonl"
+      },
+      {
+        "id": "file:scripts/init.sh",
+        "message": "Required file is missing.",
+        "passed": false,
+        "path": "baseline/scripts/init.sh"
+      },
+      {
+        "id": "file:scripts/verify.sh",
+        "message": "Required file is missing.",
+        "passed": false,
+        "path": "baseline/scripts/verify.sh"
+      },
+      {
+        "id": "file:.harness/manifest.json",
+        "message": "Required file is missing.",
+        "passed": false,
+        "path": "baseline/.harness/manifest.json"
+      },
+      {
+        "id": "json:manifest",
+        "message": "JSON file is missing.",
+        "passed": false,
+        "path": "baseline/.harness/manifest.json"
+      },
+      {
+        "id": "json:features",
+        "message": "JSON file is missing.",
+        "passed": false,
+        "path": "baseline/features.json"
+      },
+      {
+        "id": "script:executable:scripts/init.sh",
+        "message": "Script is missing or not executable.",
+        "passed": false,
+        "path": "baseline/scripts/init.sh"
+      },
+      {
+        "id": "script:executable:scripts/verify.sh",
+        "message": "Script is missing or not executable.",
+        "passed": false,
+        "path": "baseline/scripts/verify.sh"
+      }
+    ],
+    "passed": false,
+    "score": 0.0,
+    "target": "baseline"
+  },
+  "created_at": "2026-06-05T17:50:19+00:00",
+  "harness": {
+    "checks": [
+      {
+        "id": "file:AGENTS.md",
+        "message": "Required file exists.",
+        "passed": true,
+        "path": "harness/AGENTS.md"
+      },
+      {
+        "id": "file:docs/product-spec.md",
+        "message": "Required file exists.",
+        "passed": true,
+        "path": "harness/docs/product-spec.md"
+      },
+      {
+        "id": "file:docs/architecture.md",
+        "message": "Required file exists.",
+        "passed": true,
+        "path": "harness/docs/architecture.md"
+      },
+      {
+        "id": "file:docs/eval-rubric.md",
+        "message": "Required file exists.",
+        "passed": true,
+        "path": "harness/docs/eval-rubric.md"
+      },
+      {
+        "id": "file:features.json",
+        "message": "Required file exists.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "file:progress.jsonl",
+        "message": "Required file exists.",
+        "passed": true,
+        "path": "harness/progress.jsonl"
+      },
+      {
+        "id": "file:scripts/init.sh",
+        "message": "Required file exists.",
+        "passed": true,
+        "path": "harness/scripts/init.sh"
+      },
+      {
+        "id": "file:scripts/verify.sh",
+        "message": "Required file exists.",
+        "passed": true,
+        "path": "harness/scripts/verify.sh"
+      },
+      {
+        "id": "file:.harness/manifest.json",
+        "message": "Required file exists.",
+        "passed": true,
+        "path": "harness/.harness/manifest.json"
+      },
+      {
+        "id": "json:manifest",
+        "message": "JSON parsed successfully.",
+        "passed": true,
+        "path": "harness/.harness/manifest.json"
+      },
+      {
+        "id": "manifest:required-files",
+        "message": "Manifest required files match framework contract.",
+        "passed": true,
+        "path": "harness/.harness/manifest.json"
+      },
+      {
+        "id": "json:features",
+        "message": "JSON parsed successfully.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:list",
+        "message": "Feature list is present.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:1:id",
+        "message": "Feature has a unique id.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:1:acceptance",
+        "message": "Feature has acceptance criteria.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:1:verification",
+        "message": "Feature has verification steps.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:1:status",
+        "message": "Feature status is valid.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:1:evidence",
+        "message": "Feature is not marked passing.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:2:id",
+        "message": "Feature has a unique id.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:2:acceptance",
+        "message": "Feature has acceptance criteria.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:2:verification",
+        "message": "Feature has verification steps.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:2:status",
+        "message": "Feature status is valid.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:2:evidence",
+        "message": "Feature is not marked passing.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:3:id",
+        "message": "Feature has a unique id.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:3:acceptance",
+        "message": "Feature has acceptance criteria.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:3:verification",
+        "message": "Feature has verification steps.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:3:status",
+        "message": "Feature status is valid.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "features:3:evidence",
+        "message": "Feature is not marked passing.",
+        "passed": true,
+        "path": "harness/features.json"
+      },
+      {
+        "id": "progress:not-empty",
+        "message": "Progress log has at least one event.",
+        "passed": true,
+        "path": "harness/progress.jsonl"
+      },
+      {
+        "id": "progress:line:1",
+        "message": "Progress event is valid JSON.",
+        "passed": true,
+        "path": "harness/progress.jsonl"
+      },
+      {
+        "id": "script:executable:scripts/init.sh",
+        "message": "Script is executable.",
+        "passed": true,
+        "path": "harness/scripts/init.sh"
+      },
+      {
+        "id": "script:executable:scripts/verify.sh",
+        "message": "Script is executable.",
+        "passed": true,
+        "path": "harness/scripts/verify.sh"
+      },
+      {
+        "id": "script:verify",
+        "message": "Harness verification passed.",
+        "passed": true,
+        "path": "harness/scripts/verify.sh"
+      }
+    ],
+    "passed": true,
+    "score": 1.0,
+    "target": "harness"
+  },
+  "metrics": {
+    "all_features_testable": true,
+    "baseline_score": 0.0,
+    "generated_feature_count": 3,
+    "harness_score": 1.0,
+    "score_delta": 1.0,
+    "testable_feature_count": 3
+  },
+  "proof_artifacts": [
+    "baseline/PROMPT.md",
+    "harness/AGENTS.md",
+    "harness/features.json",
+    "harness/progress.jsonl",
+    "harness/scripts/verify.sh",
+    "results.json",
+    "scorecard.md"
+  ],
+  "schema_version": "0.1",
+  "task": {
+    "goal": "Build a small CRM where users can manage contacts, companies, notes, and search across records.",
+    "id": "mini-crm",
+    "name": "Mini CRM",
+    "source": "benchmark/tasks/mini_crm.json"
+  }
+}

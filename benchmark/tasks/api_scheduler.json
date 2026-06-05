@@ -1,0 +1,52 @@
+{
+  "id": "api-scheduler",
+  "name": "API Scheduler",
+  "goal": "Build an API scheduler that stores HTTP jobs, dispatches due jobs, records attempts, and retries failed calls.",
+  "features": [
+    {
+      "id": "SCH-001",
+      "category": "backend",
+      "description": "Users can create scheduled HTTP jobs through an API.",
+      "acceptance_criteria": [
+        "A job has URL, method, optional body, scheduled time, and retry policy.",
+        "The create endpoint validates required fields.",
+        "The response includes a durable job id."
+      ],
+      "verification": [
+        "Send a valid create-job request.",
+        "Send an invalid create-job request.",
+        "Confirm the valid response has an id and invalid response has validation errors."
+      ]
+    },
+    {
+      "id": "SCH-002",
+      "category": "backend",
+      "description": "Due jobs are dispatched and attempts are recorded.",
+      "acceptance_criteria": [
+        "A due job is claimed once.",
+        "The HTTP request is sent.",
+        "The attempt result is persisted."
+      ],
+      "verification": [
+        "Create a job scheduled in the past.",
+        "Run the dispatcher.",
+        "Confirm exactly one attempt is recorded."
+      ]
+    },
+    {
+      "id": "SCH-003",
+      "category": "backend",
+      "description": "Failed jobs are retried according to policy.",
+      "acceptance_criteria": [
+        "Failed attempts increment retry count.",
+        "Next retry time is scheduled without blocking the worker.",
+        "Jobs stop retrying after max attempts."
+      ],
+      "verification": [
+        "Create a job pointing to a failing endpoint.",
+        "Run the dispatcher until max attempts.",
+        "Confirm retry timing and final failure state."
+      ]
+    }
+  ]
+}

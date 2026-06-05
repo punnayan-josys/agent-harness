@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-harness.dev/schemas/manifest.schema.json",
+  "title": "Agent Harness Manifest",
+  "type": "object",
+  "required": ["schema_version", "created_at", "project", "harness", "commands", "quality_gates"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "created_at": { "type": "string" },
+    "project": {
+      "type": "object",
+      "required": ["name", "slug", "goal"],
+      "properties": {
+        "name": { "type": "string" },
+        "slug": { "type": "string" },
+        "goal": { "type": "string" }
+      }
+    },
+    "harness": {
+      "type": "object",
+      "required": ["builder", "required_files", "state_files", "feature_statuses"],
+      "properties": {
+        "builder": { "type": "string" },
+        "required_files": { "type": "array", "items": { "type": "string" } },
+        "state_files": { "type": "array", "items": { "type": "string" } },
+        "feature_statuses": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "commands": {
+      "type": "object",
+      "required": ["init", "verify"],
+      "properties": {
+        "init": { "type": "string" },
+        "verify": { "type": "string" }
+      }
+    },
+    "quality_gates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "description"],
+        "properties": {
+          "id": { "type": "string" },
+          "description": { "type": "string" }
+        }
+      }
+    }
+  }
+}

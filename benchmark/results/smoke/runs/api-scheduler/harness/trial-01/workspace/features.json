@@ -1,0 +1,56 @@
+{
+  "features": [
+    {
+      "acceptance_criteria": [
+        "A job has URL, method, optional body, scheduled time, and retry policy.",
+        "The create endpoint validates required fields.",
+        "The response includes a durable job id."
+      ],
+      "category": "backend",
+      "description": "Users can create scheduled HTTP jobs through an API.",
+      "evidence": [],
+      "id": "SCH-001",
+      "status": "failing",
+      "verification": [
+        "Send a valid create-job request.",
+        "Send an invalid create-job request.",
+        "Confirm the valid response has an id and invalid response has validation errors."
+      ]
+    },
+    {
+      "acceptance_criteria": [
+        "A due job is claimed once.",
+        "The HTTP request is sent.",
+        "The attempt result is persisted."
+      ],
+      "category": "backend",
+      "description": "Due jobs are dispatched and attempts are recorded.",
+      "evidence": [],
+      "id": "SCH-002",
+      "status": "failing",
+      "verification": [
+        "Create a job scheduled in the past.",
+        "Run the dispatcher.",
+        "Confirm exactly one attempt is recorded."
+      ]
+    },
+    {
+      "acceptance_criteria": [
+        "Failed attempts increment retry count.",
+        "Next retry time is scheduled without blocking the worker.",
+        "Jobs stop retrying after max attempts."
+      ],
+      "category": "backend",
+      "description": "Failed jobs are retried according to policy.",
+      "evidence": [],
+      "id": "SCH-003",
+      "status": "failing",
+      "verification": [
+        "Create a job pointing to a failing endpoint.",
+        "Run the dispatcher until max attempts.",
+        "Confirm retry timing and final failure state."
+      ]
+    }
+  ],
+  "schema_version": "0.1"
+}

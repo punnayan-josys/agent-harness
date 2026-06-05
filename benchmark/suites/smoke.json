@@ -1,0 +1,23 @@
+{
+  "schema_version": "0.1",
+  "id": "smoke",
+  "name": "Smoke Agent Harness Benchmark",
+  "description": "Small benchmark suite for proving baseline-vs-harness scaffold quality before live agent adapters are attached.",
+  "tasks": [
+    "benchmark/tasks/mini_crm.json",
+    "benchmark/tasks/todo_web_app.json",
+    "benchmark/tasks/api_scheduler.json"
+  ],
+  "variants": [
+    {
+      "id": "baseline",
+      "mode": "baseline",
+      "description": "The agent receives only the raw task prompt."
+    },
+    {
+      "id": "harness",
+      "mode": "harness",
+      "description": "The agent receives a self-bootstrapped repo-local harness."
+    }
+  ]
+}

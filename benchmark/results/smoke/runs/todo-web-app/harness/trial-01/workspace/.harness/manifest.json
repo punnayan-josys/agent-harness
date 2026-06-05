@@ -1,0 +1,51 @@
+{
+  "commands": {
+    "init": "scripts/init.sh",
+    "verify": "scripts/verify.sh"
+  },
+  "created_at": "2026-06-05T18:03:32+00:00",
+  "feature_count": 2,
+  "harness": {
+    "builder": "agent-harness deterministic bootstrapper",
+    "feature_statuses": [
+      "failing",
+      "passing",
+      "blocked"
+    ],
+    "required_files": [
+      "AGENTS.md",
+      "docs/product-spec.md",
+      "docs/architecture.md",
+      "docs/eval-rubric.md",
+      "features.json",
+      "progress.jsonl",
+      "scripts/init.sh",
+      "scripts/verify.sh",
+      ".harness/manifest.json"
+    ],
+    "state_files": [
+      "features.json",
+      "progress.jsonl"
+    ]
+  },
+  "project": {
+    "goal": "Build a web todo app with projects, due dates, completion status, filtering, and persistent storage.",
+    "name": "Todo Web App",
+    "slug": "todo-web-app"
+  },
+  "quality_gates": [
+    {
+      "description": "All required harness files exist.",
+      "id": "artifact-presence"
+    },
+    {
+      "description": "Every feature has acceptance criteria and verification steps.",
+      "id": "feature-testability"
+    },
+    {
+      "description": "No feature may be marked passing without evidence.",
+      "id": "evidence-before-passing"
+    }
+  ],
+  "schema_version": "0.1"
+}

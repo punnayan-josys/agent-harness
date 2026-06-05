@@ -1,0 +1,52 @@
+{
+  "id": "mini-crm",
+  "name": "Mini CRM",
+  "goal": "Build a small CRM where users can manage contacts, companies, notes, and search across records.",
+  "features": [
+    {
+      "id": "CRM-001",
+      "category": "product",
+      "description": "Users can create, edit, and list contacts.",
+      "acceptance_criteria": [
+        "A contact has a name, email, company, and notes field.",
+        "A user can create a contact and see it in the contact list.",
+        "A user can edit an existing contact."
+      ],
+      "verification": [
+        "Create a contact through the app or API.",
+        "Reload or re-query and confirm the contact persists.",
+        "Edit the contact and confirm the updated values are shown."
+      ]
+    },
+    {
+      "id": "CRM-002",
+      "category": "product",
+      "description": "Users can create companies and associate contacts with companies.",
+      "acceptance_criteria": [
+        "A company has a name and optional website.",
+        "A contact can be linked to a company.",
+        "A company detail view or response shows associated contacts."
+      ],
+      "verification": [
+        "Create a company.",
+        "Create or update a contact linked to that company.",
+        "Confirm the association is visible."
+      ]
+    },
+    {
+      "id": "CRM-003",
+      "category": "product",
+      "description": "Users can search contacts and companies by name or email.",
+      "acceptance_criteria": [
+        "Search returns matching contacts.",
+        "Search returns matching companies.",
+        "No-result states are clear."
+      ],
+      "verification": [
+        "Seed at least two contacts and two companies.",
+        "Search by partial name and email.",
+        "Confirm expected records appear and unrelated records do not."
+      ]
+    }
+  ]
+}

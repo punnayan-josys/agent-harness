@@ -1,0 +1,4 @@
+{"at": "2026-06-05T18:03:32+00:00", "event": "trial_started", "trial_id": "todo-web-app:harness:01"}
+{"at": "2026-06-05T18:03:32+00:00", "event": "harness_prepared", "worker_packet": "work/TODO-001-worker-packet.md"}
+{"at": "2026-06-05T18:03:32+00:00", "event": "agent_skipped"}
+{"at": "2026-06-05T18:03:32+00:00", "event": "trial_completed", "score": 0.9, "trial_id": "todo-web-app:harness:01"}

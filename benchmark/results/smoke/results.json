@@ -1,0 +1,288 @@
+{
+  "config": {
+    "agent_command_provided": false,
+    "timeout_seconds": 3600,
+    "trials": 1
+  },
+  "created_at": "2026-06-05T18:03:33+00:00",
+  "leaderboard": [
+    {
+      "agent_executed": false,
+      "avg_score": 0.9,
+      "max_score": 0.9,
+      "min_score": 0.9,
+      "mode": "harness",
+      "trials": 3,
+      "variant": "harness"
+    },
+    {
+      "agent_executed": false,
+      "avg_score": 0.0,
+      "max_score": 0.0,
+      "min_score": 0.0,
+      "mode": "baseline",
+      "trials": 3,
+      "variant": "baseline"
+    }
+  ],
+  "schema_version": "0.1",
+  "suite": {
+    "id": "smoke",
+    "name": "Smoke Agent Harness Benchmark",
+    "source": "benchmark/suites/smoke.json"
+  },
+  "trials": [
+    {
+      "agent": {
+        "command": null,
+        "executed": false,
+        "returncode": null,
+        "stderr": null,
+        "stdout": null,
+        "success": null
+      },
+      "metrics": {
+        "agent_executed": false,
+        "agent_success": null,
+        "artifact_score_after": 0.0,
+        "artifact_score_before": 0.0,
+        "feature_count": 0,
+        "passing_feature_count": 0,
+        "score": 0.0,
+        "testable_feature_count": 0
+      },
+      "suite_id": "smoke",
+      "task": {
+        "id": "mini-crm",
+        "name": "Mini CRM",
+        "source": "benchmark/tasks/mini_crm.json"
+      },
+      "trace": "runs/mini-crm/baseline/trial-01/trace.jsonl",
+      "trial_id": "mini-crm:baseline:01",
+      "trial_index": 1,
+      "validation": {
+        "after_passed": false,
+        "after_score": 0.0,
+        "before_passed": false,
+        "before_score": 0.0
+      },
+      "variant": {
+        "description": "The agent receives only the raw task prompt.",
+        "id": "baseline",
+        "mode": "baseline"
+      },
+      "worker_packet": null,
+      "workspace": "runs/mini-crm/baseline/trial-01/workspace"
+    },
+    {
+      "agent": {
+        "command": null,
+        "executed": false,
+        "returncode": null,
+        "stderr": null,
+        "stdout": null,
+        "success": null
+      },
+      "metrics": {
+        "agent_executed": false,
+        "agent_success": null,
+        "artifact_score_after": 1.0,
+        "artifact_score_before": 1.0,
+        "feature_count": 3,
+        "passing_feature_count": 0,
+        "score": 0.9,
+        "testable_feature_count": 3
+      },
+      "suite_id": "smoke",
+      "task": {
+        "id": "mini-crm",
+        "name": "Mini CRM",
+        "source": "benchmark/tasks/mini_crm.json"
+      },
+      "trace": "runs/mini-crm/harness/trial-01/trace.jsonl",
+      "trial_id": "mini-crm:harness:01",
+      "trial_index": 1,
+      "validation": {
+        "after_passed": true,
+        "after_score": 1.0,
+        "before_passed": true,
+        "before_score": 1.0
+      },
+      "variant": {
+        "description": "The agent receives a self-bootstrapped repo-local harness.",
+        "id": "harness",
+        "mode": "harness"
+      },
+      "worker_packet": "work/CRM-001-worker-packet.md",
+      "workspace": "runs/mini-crm/harness/trial-01/workspace"
+    },
+    {
+      "agent": {
+        "command": null,
+        "executed": false,
+        "returncode": null,
+        "stderr": null,
+        "stdout": null,
+        "success": null
+      },
+      "metrics": {
+        "agent_executed": false,
+        "agent_success": null,
+        "artifact_score_after": 0.0,
+        "artifact_score_before": 0.0,
+        "feature_count": 0,
+        "passing_feature_count": 0,
+        "score": 0.0,
+        "testable_feature_count": 0
+      },
+      "suite_id": "smoke",
+      "task": {
+        "id": "todo-web-app",
+        "name": "Todo Web App",
+        "source": "benchmark/tasks/todo_web_app.json"
+      },
+      "trace": "runs/todo-web-app/baseline/trial-01/trace.jsonl",
+      "trial_id": "todo-web-app:baseline:01",
+      "trial_index": 1,
+      "validation": {
+        "after_passed": false,
+        "after_score": 0.0,
+        "before_passed": false,
+        "before_score": 0.0
+      },
+      "variant": {
+        "description": "The agent receives only the raw task prompt.",
+        "id": "baseline",
+        "mode": "baseline"
+      },
+      "worker_packet": null,
+      "workspace": "runs/todo-web-app/baseline/trial-01/workspace"
+    },
+    {
+      "agent": {
+        "command": null,
+        "executed": false,
+        "returncode": null,
+        "stderr": null,
+        "stdout": null,
+        "success": null
+      },
+      "metrics": {
+        "agent_executed": false,
+        "agent_success": null,
+        "artifact_score_after": 1.0,
+        "artifact_score_before": 1.0,
+        "feature_count": 2,
+        "passing_feature_count": 0,
+        "score": 0.9,
+        "testable_feature_count": 2
+      },
+      "suite_id": "smoke",
+      "task": {
+        "id": "todo-web-app",
+        "name": "Todo Web App",
+        "source": "benchmark/tasks/todo_web_app.json"
+      },
+      "trace": "runs/todo-web-app/harness/trial-01/trace.jsonl",
+      "trial_id": "todo-web-app:harness:01",
+      "trial_index": 1,
+      "validation": {
+        "after_passed": true,
+        "after_score": 1.0,
+        "before_passed": true,
+        "before_score": 1.0
+      },
+      "variant": {
+        "description": "The agent receives a self-bootstrapped repo-local harness.",
+        "id": "harness",
+        "mode": "harness"
+      },
+      "worker_packet": "work/TODO-001-worker-packet.md",
+      "workspace": "runs/todo-web-app/harness/trial-01/workspace"
+    },
+    {
+      "agent": {
+        "command": null,
+        "executed": false,
+        "returncode": null,
+        "stderr": null,
+        "stdout": null,
+        "success": null
+      },
+      "metrics": {
+        "agent_executed": false,
+        "agent_success": null,
+        "artifact_score_after": 0.0,
+        "artifact_score_before": 0.0,
+        "feature_count": 0,
+        "passing_feature_count": 0,
+        "score": 0.0,
+        "testable_feature_count": 0
+      },
+      "suite_id": "smoke",
+      "task": {
+        "id": "api-scheduler",
+        "name": "API Scheduler",
+        "source": "benchmark/tasks/api_scheduler.json"
+      },
+      "trace": "runs/api-scheduler/baseline/trial-01/trace.jsonl",
+      "trial_id": "api-scheduler:baseline:01",
+      "trial_index": 1,
+      "validation": {
+        "after_passed": false,
+        "after_score": 0.0,
+        "before_passed": false,
+        "before_score": 0.0
+      },
+      "variant": {
+        "description": "The agent receives only the raw task prompt.",
+        "id": "baseline",
+        "mode": "baseline"
+      },
+      "worker_packet": null,
+      "workspace": "runs/api-scheduler/baseline/trial-01/workspace"
+    },
+    {
+      "agent": {
+        "command": null,
+        "executed": false,
+        "returncode": null,
+        "stderr": null,
+        "stdout": null,
+        "success": null
+      },
+      "metrics": {
+        "agent_executed": false,
+        "agent_success": null,
+        "artifact_score_after": 1.0,
+        "artifact_score_before": 1.0,
+        "feature_count": 3,
+        "passing_feature_count": 0,
+        "score": 0.9,
+        "testable_feature_count": 3
+      },
+      "suite_id": "smoke",
+      "task": {
+        "id": "api-scheduler",
+        "name": "API Scheduler",
+        "source": "benchmark/tasks/api_scheduler.json"
+      },
+      "trace": "runs/api-scheduler/harness/trial-01/trace.jsonl",
+      "trial_id": "api-scheduler:harness:01",
+      "trial_index": 1,
+      "validation": {
+        "after_passed": true,
+        "after_score": 1.0,
+        "before_passed": true,
+        "before_score": 1.0
+      },
+      "variant": {
+        "description": "The agent receives a self-bootstrapped repo-local harness.",
+        "id": "harness",
+        "mode": "harness"
+      },
+      "worker_packet": "work/SCH-001-worker-packet.md",
+      "workspace": "runs/api-scheduler/harness/trial-01/workspace"
+    }
+  ]
+}

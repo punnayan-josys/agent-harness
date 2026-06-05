@@ -1,0 +1,4 @@
+{"at": "2026-06-05T18:03:32+00:00", "event": "trial_started", "trial_id": "api-scheduler:baseline:01"}
+{"at": "2026-06-05T18:03:32+00:00", "event": "baseline_prepared"}
+{"at": "2026-06-05T18:03:32+00:00", "event": "agent_skipped"}
+{"at": "2026-06-05T18:03:32+00:00", "event": "trial_completed", "score": 0.0, "trial_id": "api-scheduler:baseline:01"}

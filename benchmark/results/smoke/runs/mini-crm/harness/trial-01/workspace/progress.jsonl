@@ -1,0 +1,2 @@
+{"at": "2026-06-05T18:03:32+00:00", "event": "harness_bootstrapped", "feature_count": 3, "message": "Initial self-bootstrapping harness artifacts created."}
+{"at": "2026-06-05T18:03:32+00:00", "event": "worker_packet_created", "feature_id": "CRM-001", "packet": "work/CRM-001-worker-packet.md"}

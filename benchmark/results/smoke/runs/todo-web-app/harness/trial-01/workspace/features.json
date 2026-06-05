@@ -1,0 +1,39 @@
+{
+  "features": [
+    {
+      "acceptance_criteria": [
+        "A todo has title, project, due date, and completion status.",
+        "A user can create a todo.",
+        "A user can complete and delete a todo."
+      ],
+      "category": "product",
+      "description": "Users can create, complete, and delete todos.",
+      "evidence": [],
+      "id": "TODO-001",
+      "status": "failing",
+      "verification": [
+        "Create a todo.",
+        "Mark it complete.",
+        "Delete it and confirm it no longer appears."
+      ]
+    },
+    {
+      "acceptance_criteria": [
+        "Filtering by project only shows that project's todos.",
+        "Filtering by active or completed status works.",
+        "Clearing filters restores the full list."
+      ],
+      "category": "product",
+      "description": "Users can filter todos by project and status.",
+      "evidence": [],
+      "id": "TODO-002",
+      "status": "failing",
+      "verification": [
+        "Create todos across two projects.",
+        "Apply project and status filters.",
+        "Clear filters and confirm the full list returns."
+      ]
+    }
+  ],
+  "schema_version": "0.1"
+}
